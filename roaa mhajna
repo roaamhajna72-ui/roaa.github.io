@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>האתר שלי</title>
+</head>
+<body style="background:#e3eefa; text-align:center">
+  <h1>שלום, אני השם שלכם</h1>
+  <p>תלמיד/ה בכיתה י״ב, אוהב/ת קוד ומוזיקה</p>
+  <h2>התחביבים שלי</h2>
+  <ul>
+    <li>תחביב ראשון</li>
+    <li>תחביב שני</li>
+  </ul>
+</body>
+</html>
